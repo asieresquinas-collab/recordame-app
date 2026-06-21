@@ -1,0 +1,15 @@
+{
+  "name": "Recuérdame",
+  "short_name": "Recuérdame",
+  "description": "App de notas y recordatorios con notificaciones y voz",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F0E17",
+  "theme_color": "#6C5CE7",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
